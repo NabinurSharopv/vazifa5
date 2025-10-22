@@ -1,0 +1,26 @@
+{
+    "products": [
+      {
+        "id": 1,
+        "title": "Nivea 250ml",
+        "price": 5.5,
+        "stock": 100,
+        "image": "https://images.uzum.uz/d09g1ldpb7f46s896650/t_product_540_high.jpg"
+      },
+      {
+        "id": 2,
+        "title": "Garnier 125ml",
+        "price": 3.2,
+        "stock": 50,
+        "image": "https://images.uzum.uz/d0lg53a7s4fo7mq9ua30/t_product_540_high.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Honor X7c",
+        "price": 150,
+        "stock": 30,
+        "image": "https://images.uzum.uz/cudkppui4n324lr772k0/t_product_540_high.jpg"
+      }
+    ]
+  }
+  
