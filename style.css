@@ -1,23 +1,83 @@
-.users nav {
+/* --- NAVBAR --- */
+.nav {
+  position: fixed; /* navbar doim yuqorida turadi */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
   align-items: center;
-  margin-bottom: 20px;
+  gap: 137px;
+  z-index: 1000;
 }
-.nav{
-  display: flex;
-  gap: 10px;
-}
-p{
+
+.h1 {
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
 }
+
+.katalog {
+  width: 100px;
+  height: 44px;
+  background-color: #ddd;
+  border-radius: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-container {
+  position: relative;
+  width: 400px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-icon {
+  position: absolute;
+  left: 370px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #aaa;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-item:hover {
+  color: #5e4fa2;
+}
+
+/* --- CARD QISMI --- */
 .card-container {
   display: flex;
   flex-wrap: wrap;
   gap: 50px;
   justify-content: center;
   align-items: center;
+  margin-top: 120px; /* nav pastidan boshlanishi uchun */
+  margin-bottom: 80px; /* footer tepasida joy qoldirish uchun */
 }
+
 .card {
   width: 200px;
   border: 1px solid #ddd;
@@ -25,4 +85,41 @@ p{
   text-align: center;
   border-radius: 8px;
   background: #f9f9f9;
+}
+
+/* --- FOOTER (BOTTOM NAV) --- */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-top: 1px solid #ccc;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 8px 0;
+  box-shadow: 0 -1px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.bottom-nav .nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  color: #7d7d7d;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bottom-nav .nav-item span {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.bottom-nav .nav-item:hover {
+  color: #000;
+  transform: scale(1.05);
 }

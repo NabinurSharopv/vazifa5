@@ -67,24 +67,32 @@
 // console.log(sessionStorage.length);
 // sessionStorage.removeItem("user");
 // sessionStorage.clear();
-/////////////////////////////////////////////////////////
 
+
+/////////////////////////////////////////////////////////uy-vazifa
 let user = document.querySelector(".users");
 
 // Navbarni yuqoriga qo'yamiz
 let nav = document.createElement("nav");
 nav.innerHTML = `
-  <h1>UzumMarket</h1>
-  <div class="nav">
-    <p>Hafta sotuvlari</p>
-    <p>Ona va Bolalar uchun</p>
-    <p>Yangi kolleksiya</p>
-    <p>Hobbi va ijod</p>
-    <p>Smartfonlar</p>
-    <p>Elektronika</p>
-  </div>
+<div class="nav">
+    <h1 class="h1">uzum market</h1>
+    <div class="katalog">
+        <p>katalog</p>  
+    </div>
+    <div class="search-container">
+        <input type="text" placeholder="Mahsulotlar va turkumlar izlash">
+        <span class="search-icon">🔍</span> 
+    </div>
+    <div class="nav-links">
+        <a href="#" class="nav-item">👤 Kirish</a>
+        <a href="#" class="nav-item">❤️ Saralangan</a>
+        <a href="#" class="nav-item">🛒 Savat</a>
+    </div>
+</div>
 `;
-user.append(nav);
+
+user.append(nav); 
 
 let cardContainer = document.createElement("div");
 cardContainer.classList.add("card-container");
@@ -111,9 +119,76 @@ function uiData(data) {
     let card = document.createElement("div");
     card.classList.add("card");
     card.innerHTML = `
+    <img src="https://picsum.photos/200/200?random=${element.id}" alt="${element.title}" width="200" height="200">
       <h3>${element.title}</h3>
-      <img src="https://picsum.photos/200/200?random=${element.id}" alt="${element.title}" width="200" height="200">
     `;
     cardContainer.append(card); 
   });
 }
+
+
+let footer = document.createElement("footer");
+footer.classList.add("bottom-nav");
+
+footer.innerHTML = `
+  <div class="nav-item">
+    <span>⏻</span>
+    <p>Bosh sahifa</p>
+  </div>
+  <div class="nav-item">
+    <span>🔍</span>
+    <p>Katalog</p>
+  </div>
+  <div class="nav-item">
+    <span>🛒</span>
+    <p>Savat</p>
+  </div>
+  <div class="nav-item">
+    <span>❤️</span>
+    <p>Saralangan</p>
+  </div>
+  <div class="nav-item">
+    <span>👤</span>
+    <p>Kabinet</p>
+  </div>
+`;
+document.body.append(footer);
+
+
+
+
+//22-sanadagi dars
+// const users = document.querySelector(".users");
+
+// fetch("https://68f8b266deff18f212b72478.mockapi.io/api/users")
+// .then((res) => res.json())
+// .then((data) => uiData(error));
+// .catch((error) => console.log(error));
+
+// function uiData(data){
+//   data.array.forEach(element => {
+//      let user = document.createElement("div");
+//      user.classList.add("user");
+//      user.innerHTML = `
+//        <div>ID: ${element.id}</div>
+//        <div>Name: ${element.name}</div>
+//         <div>Surname: ${element.surname}</div>
+//         <div>Phone_Number: ${element.phone_number}</div>
+//         <div>Adress: ${element.adress}</div>
+//         <div>Age: ${element.age}</div>
+//      `;
+//      user.append(user);
+//   });
+// }
+
+// function POST(data) {
+//   fetch("https://68f8b266deff18f212b72478.mockapi.io/api/users"),{
+//    method: "POST",
+//    headers: {
+//     "Content-type" : "appliacation/json",
+//    },
+//    body: JSON.stringify(data),
+//   }
+
+// }
+  
